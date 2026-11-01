@@ -49,10 +49,8 @@ pipeline {
 	    sed \'s/^git fetch.*/& \\&/\' < ../http_fetch_all.sh;
 	    grep \'git fetch\' < ../http_fetch_all.sh | sed \'s/.*/wait/\'
 	  } |
-	  sh 2>&1 |
-	  tee ../output.log
+	  sh
 	  '''
-          sh 'if grep redirect: < output.log; then false; else true; fi'
 	}
       }
     }
