@@ -1,6 +1,11 @@
 // The common preparation
 // 1. Install pyFreenet3 (could be prepared in the docker image used)
 // 2. "install" dgof     (could be prepared in the docker image used)
+// or use the docker image used:
+// podman run -it --rm --network=host \
+// -v /var/jenkins_home/mirrors/:/var/jenkins_home/mirrors/ \
+// dgof:3 bash
+// freesitemgr setup
 //
 // The logic for every repo outside of Jenkins:
 // 1. In the MIRRORS_DIR:
