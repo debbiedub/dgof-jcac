@@ -49,7 +49,7 @@ pipeline {
 	    sed \'s/^git fetch.*/& \\&/\' < ../http_fetch_all.sh;
 	    grep \'git fetch\' < ../http_fetch_all.sh | sed \'s/.*/wait/\'
 	  } |
-	  sh
+	  sh -x
 	  '''
 	}
       }
